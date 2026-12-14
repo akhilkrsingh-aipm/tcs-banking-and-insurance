@@ -27,9 +27,7 @@ Account-servicing and transaction-processing applications on the Mainframe: **CO
 
 This is where I learned what sits underneath a banking product: how a requirement lands in a COBOL program, a CICS online transaction, a DB2 table or a batch dependency. It's why, as a Product Owner later, I could talk to engineering about impact, dependencies and release risk, not just features.
 
-## What I'd say in an interview
 
-I wouldn't call TD Bank a Product Owner role. It was a technical lead role that grew into requirement refinement and delivery coordination, the foundation for the product roles that followed.
 
 [← Overview](README.md)
 
