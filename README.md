@@ -26,6 +26,6 @@ I describe what I owned and did. Where I explain how such a system typically wor
 
 *Client-confidential systems, data and internal details are intentionally excluded.*
 
-[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://akhilkrsingh-aipm.pages.dev) · [GitHub](https://github.com/akhilkrsingh-aipm)
+[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · \[[Portfolio](https://portfolio.akhilkrsingh.workers.dev/)] · [GitHub](https://github.com/akhilkrsingh-aipm)
 
 
